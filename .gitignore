@@ -45,6 +45,7 @@ MANIFEST
 .env
 *.env
 !.env.example
+!.env.ollama
 env/
 venv/
 ENV/
